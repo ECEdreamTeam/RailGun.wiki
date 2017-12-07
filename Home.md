@@ -1,17 +1,55 @@
 # Group Project: RAIL GUN
 ### by: Jake Brumfield, Shane Lambert, Mark Hutchinson
 
-## Introduction
 
-For our group project in Applied Electromagnetics, we decided to work on the Rail Gun. To start were were instructed to design and build our very own rail gun. However, our prototype was a safe design that could be built easily in a lab setting. 
+## PROBLEM STATEMENT
 
+The rail gun is consumed by difficult concepts and calculations that result in a projectile launching at a rate based on current and magnetic forces. The challenge we were faced dealt with building a rail gun and trying to simulate a larger, stronger rail gun based on varies components of the rail gun. 
+
+## GOAL OF PROJECT
+
+For our group project in Applied Electromagnetics, we decided to work on the Rail Gun. To start were were instructed to design and build our very own rail gun. Our goal and purpose of this project was to design and build a safe prototype in the lab. To start the plan was to design a prototype that had very minimal velocity from the projectile to keep the environment safe, but still get readings and an understanding. After the design and testing phase of this project, we planned to understand the math aspect of the rail gun and design ideal simulations that would give us a rail gun that launched a projectile with high velocities. 
+
+## SOLUTION DEVELOPMENT
+
+MATERIALS USED
+* Metal Wire
+* 2 Disc Magnets
+* Aluminum Foil
+* Alligator wires
+* Power Supply
+* Clip Board
+
+## RESULTS AND DISCUSSION
 
 [video](https://youtu.be/irbGc_FofNE)
+<object width="425" height="350">
+  <param name="movie" value="https://youtu.be/irbGc_FofNE" />
+  <param name="wmode" value="transparent" />
+  <embed src="https://youtu.be/irbGc_FofNE"
+         type="application/x-shockwave-flash"
+         wmode="transparent" width="425" height="350" />
+</object>
 
-<iframe width="560" height="315" src="https://youtu.be/irbGc_FofNE" frameborder="0" allowfullscreen></iframe>
 
-<object width="420" height="315"><param name="movie" value="https://youtu.be/irbGc_FofNE"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param><embed src="https://youtu.be/irbGc_FofNE" type="application/x-shockwave-flash" width="420" height="315" allowscriptaccess="always" allowfullscreen="true"></embed></object>
+## CONCLUSION
 
+
+
+## TEAM MEMBER CONTRIBUTION BREAKDOWN
+
+
+
+
+### PROJECT REQUIREMENTS
+
+Report Layout:
+I.Problem Statement
+II.Your Goals
+III.Solution Development
+IV.Results and their Discussion
+V.Conclusions
+VI.Team Member Contribution Breakdown
 
 1.  Rail Gun: From a Safe Lab Prototype to a Scalable Model 
 This project is focused on research and modeling of the rail gun concept. The US Navy is deploying a high-speed rail gun prototype; can a simple, safe and concept-proving demo be developed for our lab to illustrate the concept? The students will consider – through modeling/simulation (e.g. in MATLAB) – a design which would not require any high-voltage sources, precise timing mechanisms or any expensive equipment and yet be able to utilize same theoretical concepts with observable results. Then, based on performed measurements, calculations will be made for a scaled-up version of a realistic device. Items to be addressed:
