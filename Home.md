@@ -6,6 +6,9 @@
 
 The rail gun is consumed by difficult concepts and calculations that result in a projectile launching at a rate based on current and magnetic forces. The challenge we were faced dealt with building a rail gun and trying to simulate a larger, stronger rail gun based on varies components of the rail gun. 
 
+## WHAT IS A RAIL GUN?
+
+
 ## GOAL OF PROJECT
 
 For our group project in Applied Electromagnetics, we decided to work on the Rail Gun. To start were were instructed to design and build our very own rail gun. Our goal and purpose of this project was to design and build a safe prototype in the lab. To start the plan was to design a prototype that had very minimal velocity from the projectile to keep the environment safe, but still get readings and an understanding. After the design and testing phase of this project, we planned to understand the math aspect of the rail gun and design ideal simulations that would give us a rail gun that launched a projectile with high velocities. 
@@ -19,6 +22,9 @@ MATERIALS USED
 * Alligator wires
 * Power Supply
 * Clip Board
+
+For our design we build our rail gun with two separate sheets of aluminum foil placed on a clipboard. Each sheet was connected to either the power supplied wire or the ground wire. The projectile was built by using a metal wire from a coat hanger and a single disc magnets placed on each side of the wire. From there we were able to place the project in the middle of the two sheets of aluminum foil having a single disc magnet laying on top of a sheet of foil. This design and layout was intended to complete the circuit. The purpose of aluminum foil, metal wire, and the magnet discs were intended to be conductive materials  
+
 
 ## RESULTS AND DISCUSSION
 
