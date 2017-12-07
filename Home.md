@@ -8,6 +8,7 @@ The rail gun is consumed by difficult concepts and calculations that result in a
 
 ## WHAT IS A RAIL GUN?
 
+A rail gun is a weapon or object that uses electromagnetic forces to propulse a projectile object at a certain velocity. It does not use any sort of explosives like a normal gun. Instead the rail gun uses two conductive rails and a projectile that slides along those rails. The rails are induced with current creating the an electric field. 
 
 ## GOAL OF PROJECT
 
@@ -23,7 +24,7 @@ MATERIALS USED
 * Power Supply
 * Clip Board
 
-For our design we build our rail gun with two separate sheets of aluminum foil placed on a clipboard. Each sheet was connected to either the power supplied wire or the ground wire. The projectile was built by using a metal wire from a coat hanger and a single disc magnets placed on each side of the wire. From there we were able to place the project in the middle of the two sheets of aluminum foil having a single disc magnet laying on top of a sheet of foil. This design and layout was intended to complete the circuit. The purpose of aluminum foil, metal wire, and the magnet discs were intended to be conductive materials  
+For our design we build our rail gun with two separate sheets of aluminum foil placed on a clipboard. Each sheet was connected to either the power supplied wire or the ground wire. The projectile was built by using a metal wire from a coat hanger and a single disc magnets placed on each side of the wire. From there we were able to place the project in the middle of the two sheets of aluminum foil having a single disc magnet laying on top of a sheet of foil. This design and layout was intended to complete the circuit. The purpose of aluminum foil, metal wire, and the magnet discs were intended to be conductive materials. 
 
 
 ## RESULTS AND DISCUSSION
